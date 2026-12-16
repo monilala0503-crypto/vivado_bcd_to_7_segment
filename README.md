@@ -1,6 +1,6 @@
 ## vivado_bcd_to_7_segment
-## REG NUM :
-## NAME :
+## REG NUM : 212226370002
+## NAME : MONIKA P
 ## EXPERIMENT – 2  Design and Implementation of BCD to 7-Segment Display Decoder
 
 ## AIM
@@ -98,6 +98,7 @@ Program Boolean Board
 Input BCD using switches → observe number on display
 
 ## OUTPUT 
+![Uploading image.png…]()
 
 ## RESULT
 The BCD to 7-segment decoder is successfully designed and implemented.
