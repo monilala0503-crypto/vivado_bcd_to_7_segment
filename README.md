@@ -98,7 +98,8 @@ Program Boolean Board
 Input BCD using switches → observe number on display
 
 ## OUTPUT 
-![Uploading image.png…]()
+<img width="536" height="292" alt="image" src="https://github.com/user-attachments/assets/b871dede-d63a-486d-9471-15226efc69b7" />
+
 
 ## RESULT
 The BCD to 7-segment decoder is successfully designed and implemented.
